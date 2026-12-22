@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.nocodevista/zero-ops-ai-web-cloud",
+  "title": "NoCodeVista Zero-Ops AI Web Cloud",
+  "description": "Generate prompt-to-site pages or deploy static .zip websites via Remote MCP with auto-SSL, Edge CDN, built-in form database, clean URLs, and llms.txt.",
+  "version": "1.2.0",
+  "websiteUrl": "https://nocodevista.com/ai-web-cloud",
+  "repository": {
+    "url": "https://github.com/bharatsewani1993/nocodevista-mcp-server",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.nocodevista.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@nocodevista/mcp",
+      "version": "1.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "NOCODEVISTA_API_KEY",
+          "description": "Optional permanent or guest NoCodeVista API key (ncv_ak_...). If omitted, the bridge auto-bootstraps a free 7-day guest key.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

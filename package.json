@@ -1,0 +1,40 @@
+{
+  "name": "@nocodevista/mcp",
+  "version": "1.2.0",
+  "description": "Thin stdio-to-HTTP MCP bridge for NoCodeVista Zero-Ops AI Web Cloud (https://api.nocodevista.com/mcp).",
+  "mcpName": "com.nocodevista/zero-ops-ai-web-cloud",
+  "type": "module",
+  "bin": {
+    "nocodevista-mcp": "./bin/cli.js"
+  },
+  "files": [
+    "bin/cli.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "nocodevista",
+    "remote-mcp",
+    "static-hosting",
+    "ai-website-builder",
+    "claude-code",
+    "cursor",
+    "codex"
+  ],
+  "author": "Bharat Sewani <support@nocodevista.com>",
+  "license": "MIT",
+  "homepage": "https://nocodevista.com/ai-web-cloud",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bharatsewani1993/nocodevista-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bharatsewani1993/nocodevista-mcp-server/issues"
+  }
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hello NoCodeVista | Zero-Ops AI Web Cloud Example</title>
+  <meta name="description" content="Minimal static site example with clean extensionless URLs and Universal Form Engine support on NoCodeVista.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary">
+      <a class="brand" href="./">Hello Studio</a>
+      <div class="nav-links">
+        <a href="./" aria-current="page">Home</a>
+        <a href="about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">Static .zip Deploy Example</p>
+      <h1>Ship clean static websites in seconds</h1>
+      <p class="lead">
+        This minimal site uses clean extensionless URLs (<code>./</code> and <code>about</code>),
+        responsive CSS, and the built-in NoCodeVista Universal Form Engine.
+      </p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#contact">Send a Test Lead</a>
+        <a class="btn-secondary" href="about">Read About Page</a>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Built-in Contact Form</h2>
+      <p class="muted">
+        Submissions post directly to the NoCodeVista Universal Form Engine and appear in your dashboard database automatically.
+      </p>
+      <form id="contactForm" class="contact-form">
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required placeholder="Alex Rivera">
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="alex@example.com">
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required placeholder="Tell us about your project"></textarea>
+        </div>
+        <button class="btn-primary" type="submit">Submit Message</button>
+        <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Example static site for NoCodeVista Zero-Ops AI Web Cloud.</p>
+  </footer>
+
+  <script>
+    const form = document.getElementById('contactForm');
+    const statusEl = document.getElementById('formStatus');
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      statusEl.textContent = 'Sending...';
+      const formData = new FormData(form);
+      const payload = {
+        formName: 'Contact Form',
+        domain: window.location.hostname,
+        fields: {
+          name: formData.get('name'),
+          email: formData.get('email'),
+          message: formData.get('message')
+        }
+      };
+
+      try {
+        const res = await fetch('https://api.nocodevista.com/api/v1/public/forms/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (!res.ok) {
+          throw new Error('Submission failed');
+        }
+        statusEl.textContent = 'Thanks! Your message has been saved.';
+        form.reset();
+      } catch {
+        statusEl.textContent = 'Could not submit right now. Please try again.';
+      }
+    });
+  </script>
+</body>
+</html>
