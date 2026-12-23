@@ -70,9 +70,10 @@
       statusEl.textContent = 'Sending...';
       const formData = new FormData(form);
       const payload = {
-        formName: 'Contact Form',
+        websiteId: window.location.hostname,
+        componentKey: 'contact_form',
         domain: window.location.hostname,
-        fields: {
+        data: {
           name: formData.get('name'),
           email: formData.get('email'),
           message: formData.get('message')
@@ -85,8 +86,9 @@
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(payload)
         });
-        if (!res.ok) {
-          throw new Error('Submission failed');
+        const result = await res.json().catch(() => ({}));
+        if (!res.ok || result.success === false) {
+          throw new Error(result.message || 'Submission failed');
         }
         statusEl.textContent = 'Thanks! Your message has been saved.';
         form.reset();

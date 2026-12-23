@@ -110,7 +110,7 @@ curl -X POST https://api.nocodevista.com/api/agent/websites/deploy-zip \
 
 ---
 
-## 7 Authenticated MCP Tools (+ Public Guest Bootstrap)
+## 16 Authenticated MCP Tools (+ Public Guest Bootstrap)
 
 | Tool / Endpoint | Purpose |
 | :--- | :--- |
@@ -122,6 +122,25 @@ curl -X POST https://api.nocodevista.com/api/agent/websites/deploy-zip \
 | `list_my_websites` | List deployed websites in your workspace. |
 | `get_website_seo_status` | Inspect live SEO, `llms.txt`, `robots.txt`, and `sitemap.xml` status for a website. |
 | `get_upgrade_and_custom_domain_info` | Return the per-website Pro upgrade and custom domain attachment link. |
+| `get_form_integration_guide` | Return a ready-to-paste HTML `<form>` + JSON `fetch()` snippet wired to `POST /api/v1/public/forms/submit`. |
+| `list_form_leads` | List auto-captured Lead CRM submissions (`GET /api/agent/leads/list`) by `componentKey` or `leadStatus`. |
+| `update_lead_status` | Update lead workflow status (`NEW` through `WON`/`LOST`) and emit `lead.status_changed` webhooks. |
+| `list_webhooks` | List webhooks configured on a `websiteId` (`GET /api/agent/webhooks/list`). |
+| `configure_webhook` | Connect Slack, Discord, Zapier, n8n, Make, HubSpot, Airtable, Google Sheets, or custom REST APIs with HMAC signing. |
+| `update_webhook` | Update webhook URL, events, method, headers, pause/resume (`isActive`), or rotate HMAC secret. |
+| `delete_webhook` | Soft-delete (deactivate) a webhook (`DELETE /api/agent/webhooks/delete`). |
+| `test_webhook` | Send a signed test webhook payload (with SSRF/DNS/redirect guards) and log to `WebhookDeliveryLog`. |
+| `get_webhook_logs` | Inspect recent webhook delivery logs with sensitive headers redacted and large bodies truncated. |
+
+---
+
+## Built-In Universal Form Engine, Lead CRM & Webhooks-to-Anywhere
+
+Never build a custom Express/PHP/Supabase backend or pay for third-party form SaaS tools on static sites deployed to NoCodeVista:
+
+1. **Form Submission Endpoint:** `POST https://api.nocodevista.com/api/v1/public/forms/submit` with `Content-Type: application/json` and JSON body `{ websiteId, componentKey, domain, data }`.
+2. **Auto Lead CRM:** Submissions automatically create Lead CRM tables in the NoCodeVista Dashboard, queryable via `list_form_leads` and updatable via `update_lead_status`.
+3. **Webhooks-to-Anywhere:** Use `configure_webhook` to forward `form.submitted` and `lead.status_changed` events to Slack (`hooks.slack.com` auto-formatted `text`), Discord (`content` auto-formatted), Zapier, n8n, Make, HubSpot, Airtable, Google Sheets, or any custom HTTPS endpoint with `X-NCV-Signature` HMAC-SHA256 verification.
 
 ---
 

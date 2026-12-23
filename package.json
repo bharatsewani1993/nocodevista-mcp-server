@@ -1,6 +1,6 @@
 {
   "name": "@nocodevista/mcp",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Thin stdio-to-HTTP MCP bridge for NoCodeVista Zero-Ops AI Web Cloud (https://api.nocodevista.com/mcp).",
   "mcpName": "com.nocodevista/zero-ops-ai-web-cloud",
   "type": "module",
