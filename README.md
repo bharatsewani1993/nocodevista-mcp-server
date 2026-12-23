@@ -1,6 +1,10 @@
 # NoCodeVista Zero-Ops AI Web Cloud (Remote MCP Server)
 
-Deploy AI-built or static `.zip` websites straight from **Claude Code**, **Cursor**, **Codex**, **VS Code**, or **ChatGPT** via Remote MCP (`https://api.nocodevista.com/mcp`) with auto-SSL, Global Edge CDN, built-in form database, clean extensionless URLs, and automatic `llms.txt` + `robots.txt` + `sitemap.xml`.
+[![MCP Registry](https://img.shields.io/badge/MCP_Registry-com.nocodevista-0f766e)](https://registry.modelcontextprotocol.io/v0/servers?search=nocodevista)
+[![npm](https://img.shields.io/npm/v/@nocodevista/mcp)](https://www.npmjs.com/package/@nocodevista/mcp)
+[![Glama MCP](https://img.shields.io/badge/Glama-MCP_Listing-blue)](https://glama.ai/mcp/connectors/com.nocodevista/zero-ops-ai-web-cloud)
+
+Deploy AI-built or static `.zip` websites straight from **Claude Code**, **Cursor**, **Codex**, or **ChatGPT** via Remote MCP (`https://api.nocodevista.com/mcp`) with auto-SSL, Global Edge CDN, built-in form database, clean extensionless URLs, and automatic `llms.txt` + `robots.txt` + `sitemap.xml`.
 
 - **Human Guide & Quickstart:** https://nocodevista.com/ai-web-cloud
 - **LLM Curated Index:** https://nocodevista.com/llms.txt
