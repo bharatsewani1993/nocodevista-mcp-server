@@ -5,7 +5,7 @@
   "mcpName": "com.nocodevista/zero-ops-ai-web-cloud",
   "type": "module",
   "bin": {
-    "nocodevista-mcp": "./bin/cli.js"
+    "nocodevista-mcp": "bin/cli.js"
   },
   "files": [
     "bin/cli.js",
