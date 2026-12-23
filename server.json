@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.nocodevista/zero-ops-ai-web-cloud",
   "title": "NoCodeVista Zero-Ops AI Web Cloud",
-  "description": "Generate prompt-to-site pages or deploy static .zip websites via Remote MCP with auto-SSL, Edge CDN, built-in form database, clean URLs, and llms.txt.",
+  "description": "Deploy static .zip or prompt-to-site websites via Remote MCP with auto-SSL, CDN, forms & llms.txt.",
   "version": "1.2.0",
   "websiteUrl": "https://nocodevista.com/ai-web-cloud",
   "repository": {
