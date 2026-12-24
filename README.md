@@ -155,7 +155,7 @@ Never build a custom Express/PHP/Supabase backend or pay for third-party form Sa
 
 Unlike typical budget shared hosting plans capped around 25 to 30 concurrent connections, NoCodeVista serves every site over an auto-scaling Global Edge CDN with built-in form storage and automatic AI-SEO files.
 
-| Feature | Free (Per Website) | Pro (`$49/year` or localized PPP per website) |
+| Feature | Free (Per Website) | Pro (`$99/year` USD per website, `$8.25/mo` billed annually) |
 | :--- | :--- | :--- |
 | Compressed `.zip` limit | `10 MB` | `25 MB` |
 | Uncompressed site limit | `100 MB` | `250 MB` |
