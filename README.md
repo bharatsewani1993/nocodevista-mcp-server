@@ -147,7 +147,7 @@ Never build a custom Express/PHP/Supabase backend or pay for third-party form Sa
 - **Zero Server, Database, or Migration Maintenance:** Skip spinning up Express/PHP mailers, managing SQL/NoSQL tables, configuring CORS, or maintaining retry queues.
 - **High-Availability Lead Capture + Retries:** Leads persist immediately in managed database storage even if external tools (Slack, Zapier, CRM) are temporarily unreachable; automatic exponential-backoff retries and immutable delivery audit logs keep workflows reliable.
 - **Safer by Default:** Protected out of the box with subnet rate limiting, payload and schema-bloat sanitization against injection attacks, SSRF and DNS-rebinding defenses (blocking loopback, metadata `169.254.169.254`, private CIDRs, and IPv6 tunnels up to socket connect time), disabled redirects, HTTPS-only production delivery, HMAC-SHA256 signing (`X-NCV-Signature`), and redacted delivery logs.
-- **Strict Tenant Isolation:** Every Lead CRM and Webhook call enforces ID validation and organization ownership.
+- **Strict Tenant Isolation:** Every Lead CRM and Webhook call enforces ID validation and workspace user/website ownership.
 
 ---
 
