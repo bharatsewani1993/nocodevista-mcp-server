@@ -110,7 +110,7 @@ curl -X POST https://api.nocodevista.com/api/agent/websites/deploy-zip \
 
 ---
 
-## 16 Authenticated MCP Tools (+ Public Guest Bootstrap)
+## 108 UI-Verified Active MCP Tools (`v2.0.0`) (+ Public Guest Bootstrap)
 
 | Tool / Endpoint | Purpose |
 | :--- | :--- |
@@ -122,6 +122,7 @@ curl -X POST https://api.nocodevista.com/api/agent/websites/deploy-zip \
 | `list_my_websites` | List deployed websites in your workspace. |
 | `get_website_seo_status` | Inspect live SEO, `llms.txt`, `robots.txt`, and `sitemap.xml` status for a website. |
 | `get_upgrade_and_custom_domain_info` | Return the per-website Pro upgrade and custom domain attachment link. |
+| `create_upgrade_payment_link` | Generate a direct website-specific Paddle checkout URL (`$99/year` USD) to upgrade a website to Pro. |
 | `get_form_integration_guide` | Return a ready-to-paste HTML `<form>` + JSON `fetch()` snippet wired to `POST /api/v1/public/forms/submit`. |
 | `list_form_leads` | List auto-captured Lead CRM submissions (`GET /api/agent/leads/list`) by `componentKey` or `leadStatus`. |
 | `update_lead_status` | Update lead workflow status (`NEW` through `WON`/`LOST`) and emit `lead.status_changed` webhooks. |
@@ -131,6 +132,15 @@ curl -X POST https://api.nocodevista.com/api/agent/websites/deploy-zip \
 | `delete_webhook` | Soft-delete (deactivate) a webhook (`DELETE /api/agent/webhooks/delete`). |
 | `test_webhook` | Send a signed test webhook payload (with SSRF/DNS/redirect guards) and log to `WebhookDeliveryLog`. |
 | `get_webhook_logs` | Inspect recent webhook delivery logs with sensitive headers redacted and large bodies truncated. |
+
+### Additional v2.0.0 Full-Platform Tool Packs (via `tools/list` on `POST /mcp`)
+- **Domains, Robots.txt & Site Lifecycle (16 tools):** Custom domain add/verify/assign/detach, `robots.txt` editor, subdomain checks, safe settings updates, publish/unpublish, and full re-renders.
+- **Pages, AI Copilot & Revision History (17 tools):** Full page CRUD, publish/unpublish, clone, AI page generation, AI Copilot editing, `validate_page_js`, `page_save` revision restore, and component registry browsing.
+- **Dynamic Schemas & Data Records (11 tools):** Create/update/clone/archive tables and run record CRUD + bulk inserts (auto-provisions DB on static `.zip` sites).
+- **Bookings, Instagram Reels & Store Payments Read (10 tools):** Appointment booking config, Instagram Reels sync/media (DM rules excluded), and masked read-only storefront payment settings.
+- **Team, RBAC, Support, Live Chat, Affiliates, Profile & API Keys (33 tools):** Members/invites, roles/permissions, support tickets (private internal notes excluded), live chat, affiliates, profile, and scoped API keys (scope escalation blocked).
+- **Billing & Subscriptions (5 tools):** `create_upgrade_payment_link`, plans, website subscriptions, and billing history.
+- **Human-Only Confirmation Gates:** Destructive/sensitive tools (`delete_website`, `delete_custom_domain`, `cancel_website_subscription`, `delete_agent_key`, `update_payment_config`) never execute destructively via MCP; they return direct dashboard confirmation URLs for the real account owner.
 
 ---
 
