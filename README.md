@@ -3,6 +3,9 @@
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-com.nocodevista-0f766e)](https://registry.modelcontextprotocol.io/v0/servers?search=nocodevista)
 [![npm](https://img.shields.io/npm/v/@nocodevista/mcp)](https://www.npmjs.com/package/@nocodevista/mcp)
 [![Glama MCP](https://img.shields.io/badge/Glama-MCP_Listing-blue)](https://glama.ai/mcp/connectors/com.nocodevista/zero-ops-ai-web-cloud)
+[![Glama Score](https://glama.ai/mcp/servers/bharatsewani1993/nocodevista-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/bharatsewani1993/nocodevista-mcp-server)
+[![MCP Marketplace](https://img.shields.io/badge/MCP_Marketplace-10.0%2F10_Low_Risk-16a34a)](https://mcp-marketplace.io/server/com-nocodevista-zero-ops-ai-web-cloud)
+[![Grok Build Directory](https://img.shields.io/badge/Grok_Build-Plugin_Live-111827)](https://grok-build.directory/plugins/nocodevista-zero-ops-ai-web-cloud)
 
 Deploy AI-built or static `.zip` websites straight from **Claude Code**, **Cursor**, **Codex**, or **ChatGPT** via Remote MCP (`https://api.nocodevista.com/mcp`) with auto-SSL, Global Edge CDN, built-in form database, clean extensionless URLs, and automatic `llms.txt` + `robots.txt` + `sitemap.xml`.
 
@@ -94,6 +97,24 @@ If your client prefers a local stdio command (and auto-bootstraps a free 7-day g
   }
 }
 ```
+
+### Gemini CLI Extension (`gemini-extension.json`)
+
+```bash
+gemini extensions install https://github.com/bharatsewani1993/nocodevista-mcp-server
+```
+
+### Claude Code Plugin (`.claude-plugin/plugin.json` + `.mcp.json`)
+
+This repo ships ready-to-use `.claude-plugin/plugin.json`, `.mcp.json`, and `SKILL.md` manifests for Claude Code plugin marketplaces (such as `claudepluginhub.com`).
+
+### Antigravity Plugin (`plugin.json` + `mcp_config.json`)
+
+This repo ships a ready-to-use Antigravity plugin bundle (`plugin.json`, `mcp_config.json`, `assets/logo.png`, and `skills/nocodevista-deploy/SKILL.md`).
+
+### VS Code Wrapper Extension (`vscode-extension/`)
+
+A minimal zero-dependency VS Code extension contributing `mcpServerDefinitionProviders` for `https://api.nocodevista.com/mcp` lives in [`./vscode-extension`](./vscode-extension). Package with `npx @vscode/vsce package` inside that folder to publish to the VS Code Marketplace.
 
 ### Direct cURL `.zip` Deploy (REST API)
 

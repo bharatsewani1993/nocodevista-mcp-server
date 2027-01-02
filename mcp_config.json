@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "nocodevista": {
+      "serverUrl": "https://api.nocodevista.com/mcp"
+    }
+  }
+}

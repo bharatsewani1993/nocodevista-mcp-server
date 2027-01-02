@@ -1,0 +1,18 @@
+{
+  "name": "nocodevista-zero-ops-ai-web-cloud",
+  "displayName": "NoCodeVista Zero-Ops AI Web Cloud",
+  "description": "Deploy static .zip or prompt-to-site websites via Remote MCP with auto-SSL, Edge CDN, built-in Lead CRM forms, signed webhooks, and automatic llms.txt.",
+  "version": "1.3.3",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "Bharat Sewani",
+    "url": "https://nocodevista.com"
+  },
+  "homepage": "https://nocodevista.com/ai-web-cloud",
+  "repository": "https://github.com/bharatsewani1993/nocodevista-mcp-server",
+  "suggestedPrompts": [
+    "Deploy this static website folder to NoCodeVista and return the live URL and claim link",
+    "Generate a responsive SaaS landing page on NoCodeVista with a built-in contact form",
+    "Check SEO, llms.txt, robots.txt, and sitemap.xml status for my deployed NoCodeVista site"
+  ]
+}
