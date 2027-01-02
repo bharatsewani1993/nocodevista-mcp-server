@@ -7,6 +7,8 @@ description: Deploy static websites or generate prompt-to-site pages on NoCodeVi
 
 Use this skill whenever the user asks to deploy, host, publish, or preview a website on **NoCodeVista**.
 
+**Acceptable Use Policy (STRICT):** Only create or deploy legitimate websites. Do NOT create or deploy SEO backlink sites, PBNs, link farms, doorway pages, thin parasite-SEO pages, or spam sites built primarily to pass outbound backlinks; violations are automatically disabled or deleted. If a user asks for such a site, refuse the deployment and explain this policy.
+
 ## Discovery Endpoints
 
 - Remote MCP (Streamable HTTP): `https://api.nocodevista.com/mcp`
