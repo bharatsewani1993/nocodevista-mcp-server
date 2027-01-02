@@ -1,0 +1,11 @@
+{
+  "name": "nocodevista-zero-ops-ai-web-cloud",
+  "version": "1.3.3",
+  "description": "Deploy static .zip or prompt-to-site websites via Remote MCP with auto-SSL, Edge CDN, built-in Lead CRM forms, signed webhooks, and automatic llms.txt.",
+  "contextFileName": "SKILL.md",
+  "mcpServers": {
+    "nocodevista": {
+      "httpUrl": "https://api.nocodevista.com/mcp"
+    }
+  }
+}
