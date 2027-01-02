@@ -11,6 +11,8 @@ Deploy AI-built or static `.zip` websites straight from **Claude Code**, **Curso
 - **OpenAPI 3.1 Spec:** https://nocodevista.com/openapi.json
 - **MCP Server Card:** https://nocodevista.com/.well-known/mcp/server-card.json
 
+> **Acceptable Use Policy (STRICT):** Legitimate websites only. SEO backlink sites, PBNs, link farms, doorway pages, thin parasite-SEO pages, and spam sites built primarily to pass outbound backlinks are prohibited and automatically disabled or deleted.
+
 ---
 
 ## Just Tell Your AI (Zero-URL Quick Prompt)
